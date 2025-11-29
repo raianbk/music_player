@@ -232,10 +232,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
                     leading: CircleAvatar(
                       backgroundColor: Colors.blue.shade100,
-                      child: Icon(
-                        isCurrent ? Icons.music_note : Icons.audiotrack,
-                        color: Colors.blue.shade700,
-                      ),
+                      child: Text('${index + 1}'),
                     ),
 
                     trailing: IconButton(
